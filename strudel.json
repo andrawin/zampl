@@ -38,6 +38,11 @@
     "samples/3pads/70_2000Pads_VP330_As3.wav",
     "samples/3pads/71_2000Pads_VP330_B3.wav"
   ],
+  "ank": [
+    "samples/ethnics/ank/1_SO_PAWKO_PERC_Texture_Loop_Angklung_G%23.wav",
+    "samples/ethnics/ank/2_SO_PAWKO_PERC_Texture_Loop_Angklung_A%23.wav",
+    "samples/ethnics/ank/3_SO_PAWKO_PERC_Texture_Loop_Angklung_C%23.wav"
+  ],
   "bramen": [
     "samples/bramen/173_amen_4th_gen-02.wav",
     "samples/bramen/8-bit_amen.wav",
@@ -461,6 +466,15 @@
     "samples/bzarp/4_bzarp_125_E.wav",
     "samples/bzarp/5_bzarp_77.wav"
   ],
+  "chung": [
+    "samples/ethnics/chung/1_SO_CG_160_guzheng_dali_Gbm.wav",
+    "samples/ethnics/chung/2_RARE_GS1_Chinese_Ruan_one_shot_wet_strum_Gmaj.wav",
+    "samples/ethnics/chung/3_PHT_loop_melody_flute_xiao_tower_150_F_Minor.wav",
+    "samples/ethnics/chung/4_DBK_TCIII_144_yangqin_loop_hanzo_hasashi_Fmin.wav",
+    "samples/ethnics/chung/5_KMRBI_GHHS_80_keys_piano_loop_sneaky_Dm.wav",
+    "samples/ethnics/chung/6_KMRBI_GHHS_80_keys_celeste_loop_low_mystery_F%23m.wav",
+    "samples/ethnics/chung/7_RARE_guzheng_zither_strings_melody_Amin_80_loop.wav"
+  ],
   "drx": [
     "samples/drx/1_drx_160.wav",
     "samples/drx/2_drx_160.wav",
@@ -506,6 +520,10 @@
     "samples/gtrx/4_gtrx_150_C%23.wav",
     "samples/gtrx/5_gtrx_150_E.wav",
     "samples/gtrx/6_gtrx_150_F.wav"
+  ],
+  "hem": [
+    "samples/ethnics/hem/1_EX_120_loop_small_ensemble_repitched_wet_Emaj.wav",
+    "samples/ethnics/hem/2_EX_120_loop_suling_flute_autofilter_Gmaj.wav"
   ],
   "jaman": [
     "samples/jaman/jaman.wav"
@@ -604,6 +622,10 @@
     "samples/lazer/modlaz_5.wav",
     "samples/lazer/modlaz_6.wav"
   ],
+  "manus": [
+    "samples/tahux/manus/manusia_1.wav",
+    "samples/tahux/manus/manusia_2.wav"
+  ],
   "metl": [
     "samples/metl/Alex%20-%20Dmin%2094bpm.wav",
     "samples/metl/Cavern%20-%20Dmin%20115bpm.wav",
@@ -651,6 +673,9 @@
     "samples/psiew/3_psiew_172_D%23min.wav",
     "samples/psiew/4_psiew_172_Dmin.wav",
     "samples/psiew/5_psiew_172_Dmin.wav"
+  ],
+  "sahur": [
+    "samples/tahux/sahur/sahur.wav"
   ],
   "sftnoise": [
     "samples/sftnoise/shift_reg_noise_fast-01_Beckstrom.wav",
@@ -747,6 +772,11 @@
   "vibr": [
     "samples/vibr/1_vibr.wav",
     "samples/vibr/2_vibr.wav"
+  ],
+  "vox": [
+    "samples/ethnics/vox/1_vox.wav",
+    "samples/ethnics/vox/2_vox.wav",
+    "samples/ethnics/vox/3_voxwav.wav"
   ],
   "wadaf": [
     "samples/wadaf/1_wadafakisdat.mp3",

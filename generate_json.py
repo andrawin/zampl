@@ -25,6 +25,16 @@ for root, dirs, files in os.walk("samples"):
     name = rel.replace("/", "_")
     banks[name] = [quote(f"samples/{rel}/{f}") for f in audio]
 
+# Nested folders also get their short leaf name (ethnics/ank -> "ank"),
+# unless that name is already taken by another bank.
+aliases = {}
+for name, paths in banks.items():
+    if "_" in name and "/" in paths[0].replace("samples/", "", 1).rsplit("/", 1)[0]:
+        leaf = name.rsplit("_", 1)[-1]
+        if leaf not in banks and leaf not in aliases:
+            aliases[leaf] = paths
+banks.update(aliases)
+
 out = {"_base": BASE}
 out.update(dict(sorted(banks.items())))
 
